@@ -2,15 +2,15 @@
 in scripts/json/results.js
 ```javascript
 "potatolover" /* reference id */ : {
-    "result": "You're a Potato lover" /* display text */,
-    "desc": "Someone who loves potatoes." /* description */
+    "result_en" /* property id and language code */ : "You're a Potato lover" /* display text */,
+    "desc_en" /* property id and language code */ : "Someone who loves potatoes." /* description */
 }
 ```
 ## Adding Buttons
 in scripts/json/buttons.js
 ```javascript
 "potato" /* reference id */ : {
-    "text": "I love potatoes!" /* button text */,
+    "text_en" /* property id and language code */ : "I love potatoes!" /* button text */,
     "color": "#b79268" /* button color */
 }
 ```
@@ -18,7 +18,7 @@ in scripts/json/buttons.js
 in scripts/json/questions.js
 ```javascript
 "example_question" /* reference id */ : {
-    "question": "Do you like potatoes?" /* display text */,
+    "question_en" /* property id and language code */ : "Do you like potatoes?" /* display text */,
     "answers": [ /* possible answers (buttons) to show */
         "potato",
         "nopotato"
@@ -29,5 +29,12 @@ in scripts/json/questions.js
     "nextquestion": { /* for answers that result in another question being showed */
         "nopotato" /* the answer for which this applies */ : "example_question2" /* the question to be shown */,
     }
+}
+```
+## Adding Languages
+in scripts/json/loc.js
+```javascript
+"en" /* reference id */ : {
+    "property" /* property id */ : "PROPERTY BOTTOM TEXT" /* property text/value */
 }
 ```
